@@ -1,0 +1,569 @@
+[
+    {
+        "identifier": "I.Def.1",
+        "title": "Point",
+        "category": "definition",
+        "description": "A point has no constituent parts.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.2",
+        "title": "Line",
+        "category": "definition",
+        "description": "A line has length but no width.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.3",
+        "title": "Endpoints of a line",
+        "category": "definition",
+        "description": "The extremities of a line are points.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.4",
+        "title": "Straight line",
+        "category": "definition",
+        "description": "A straight line lies uniformly with respect to its own points.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.5",
+        "title": "Surface",
+        "category": "definition",
+        "description": "A surface possesses length and width but no thickness.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.6",
+        "title": "Edges of a surface",
+        "category": "definition",
+        "description": "Lines form the extremities of a surface.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.7",
+        "title": "Plane surface",
+        "category": "definition",
+        "description": "A plane surface lies uniformly with respect to the straight lines on it.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.8",
+        "title": "Plane angle",
+        "category": "definition",
+        "description": "Two lines meeting in a plane, without forming a single straight line, determine an inclination called an angle.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.9",
+        "title": "Rectilinear angle",
+        "category": "definition",
+        "description": "An angle whose two bounding lines are straight is rectilinear.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.10",
+        "title": "Right angle and perpendicular",
+        "category": "definition",
+        "description": "When one straight line meets another and the resulting neighboring angles are equal, each is a right angle and the lines are perpendicular.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.11",
+        "title": "Obtuse angle",
+        "category": "definition",
+        "description": "An angle larger than a right angle is obtuse.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.12",
+        "title": "Acute angle",
+        "category": "definition",
+        "description": "An angle smaller than a right angle is acute.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.13",
+        "title": "Boundary",
+        "category": "definition",
+        "description": "A boundary is the extremity of an object.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.14",
+        "title": "Figure",
+        "category": "definition",
+        "description": "A figure is enclosed by one or more boundaries.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.15",
+        "title": "Circle",
+        "category": "definition",
+        "description": "A circle is a planar figure enclosed by a curve whose points are all equally distant from a fixed interior point.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.16",
+        "title": "Center of a circle",
+        "category": "definition",
+        "description": "The interior point equidistant from the circumference is the center.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.17",
+        "title": "Diameter",
+        "category": "definition",
+        "description": "A diameter is a straight segment joining two points of a circle through its center; it divides the circle into two equal parts.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.18",
+        "title": "Semicircle",
+        "category": "definition",
+        "description": "A semicircle is bounded by a diameter and the corresponding arc; its center is that of the original circle.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.19",
+        "title": "Rectilinear figures",
+        "category": "definition",
+        "description": "Figures bounded by straight lines are classified as triangles, quadrilaterals, or polygons with more than four sides.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.20",
+        "title": "Triangle classification by sides",
+        "category": "definition",
+        "description": "An equilateral triangle has three equal sides, an isosceles triangle has exactly two equal sides in Euclid's terminology, and a scalene triangle has three distinct side lengths.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.21",
+        "title": "Triangle classification by angles",
+        "category": "definition",
+        "description": "A right triangle contains a right angle; an obtuse triangle contains an obtuse angle; an acute triangle has three acute angles.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.22",
+        "title": "Quadrilateral classification",
+        "category": "definition",
+        "description": "Euclid distinguishes squares, non-square rectangles, non-square rhombi, and rhomboids with equal opposite sides and angles but neither equilateral nor rectangular. Other quadrilaterals are called trapezia.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.Def.23",
+        "title": "Parallel lines",
+        "category": "definition",
+        "description": "Coplanar straight lines that never intersect, even when extended indefinitely in either direction, are parallel.",
+        "dependencies": []
+    },
+    {
+        "identifier": "P1",
+        "title": "Drawing a straight line",
+        "category": "postulate",
+        "description": "A straight line can be drawn between any two points.",
+        "dependencies": []
+    },
+    {
+        "identifier": "P2",
+        "title": "Extending a straight line",
+        "category": "postulate",
+        "description": "A finite straight segment may be prolonged indefinitely along the same line.",
+        "dependencies": []
+    },
+    {
+        "identifier": "P3",
+        "title": "Drawing a circle",
+        "category": "postulate",
+        "description": "A circle can be constructed from a specified center and radius.",
+        "dependencies": []
+    },
+    {
+        "identifier": "P4",
+        "title": "Equality of right angles",
+        "category": "postulate",
+        "description": "Every right angle has the same measure.",
+        "dependencies": []
+    },
+    {
+        "identifier": "P5",
+        "title": "Parallel postulate",
+        "category": "postulate",
+        "description": "If a transversal intersects two straight lines and the interior angles on one side total less than two right angles, the extended lines meet on that side.",
+        "dependencies": []
+    },
+    {
+        "identifier": "CN1",
+        "title": "Transitivity of equality",
+        "category": "common_notion",
+        "description": "When two quantities are each equal to a third quantity, they are equal to one another.",
+        "dependencies": []
+    },
+    {
+        "identifier": "CN2",
+        "title": "Adding equals",
+        "category": "common_notion",
+        "description": "Adding equal quantities to equal quantities produces equal totals.",
+        "dependencies": []
+    },
+    {
+        "identifier": "CN3",
+        "title": "Subtracting equals",
+        "category": "common_notion",
+        "description": "Removing equal quantities from equal quantities leaves equal remainders.",
+        "dependencies": []
+    },
+    {
+        "identifier": "CN4",
+        "title": "Coincidence",
+        "category": "common_notion",
+        "description": "Objects that coincide exactly are equal.",
+        "dependencies": []
+    },
+    {
+        "identifier": "CN5",
+        "title": "Whole and part",
+        "category": "common_notion",
+        "description": "A whole exceeds any of its proper parts.",
+        "dependencies": []
+    },
+    {
+        "identifier": "I.1",
+        "title": "Equilateral triangle construction",
+        "category": "proposition",
+        "description": "Given a segment, construct a triangle having that segment as a side and all three sides equal.",
+        "dependencies": ["P3","P1","I.Def.15","CN1","I.Def.20"]
+    },
+    {
+        "identifier": "I.2",
+        "title": "Copying a segment to a point",
+        "category": "proposition",
+        "description": "Construct a segment of a specified length with one endpoint at a prescribed point.",
+        "dependencies": ["P1","I.1","P2","P3","I.Def.15","CN3","CN1"]
+    },
+    {
+        "identifier": "I.3",
+        "title": "Cutting off a shorter length",
+        "category": "proposition",
+        "description": "Given two segments of unequal length, mark off a portion of the longer that matches the shorter.",
+        "dependencies": ["I.2","P3","I.Def.15","CN1"]
+    },
+    {
+        "identifier": "I.4",
+        "title": "Side-angle-side congruence",
+        "category": "proposition",
+        "description": "Two triangles with corresponding pairs of sides and equal included angles have equal corresponding third sides, equal areas and equal remaining angles.",
+        "dependencies": ["CN4"]
+    },
+    {
+        "identifier": "I.5",
+        "title": "Base angles of an isosceles triangle",
+        "category": "proposition",
+        "description": "The base angles of an isosceles triangle are equal; extending its equal sides past the base also gives equal angles below the base.",
+        "dependencies": ["I.Def.20","P2","I.3","P1","I.4","CN3"]
+    },
+    {
+        "identifier": "I.6",
+        "title": "Converse isosceles triangle theorem",
+        "category": "proposition",
+        "description": "Equal angles in a triangle lie opposite sides of equal length.",
+        "dependencies": ["I.3","P1","I.4","CN5"]
+    },
+    {
+        "identifier": "I.7",
+        "title": "Uniqueness of a triangle on one side of its base",
+        "category": "proposition",
+        "description": "Fix two endpoints and the distances of a third point from them. At most one such third point exists on a specified side of their connecting line.",
+        "dependencies": ["P1","I.5","CN5"]
+    },
+    {
+        "identifier": "I.8",
+        "title": "Side-side-side congruence",
+        "category": "proposition",
+        "description": "If all three corresponding sides of two triangles have equal lengths, the angles between corresponding pairs of sides are equal.",
+        "dependencies": ["I.7","CN4"]
+    },
+    {
+        "identifier": "I.9",
+        "title": "Angle bisection",
+        "category": "proposition",
+        "description": "Construct a ray dividing a prescribed rectilinear angle into two equal angles.",
+        "dependencies": ["I.3","P1","I.1","I.Def.20","I.8"]
+    },
+    {
+        "identifier": "I.10",
+        "title": "Segment bisection",
+        "category": "proposition",
+        "description": "Construct the midpoint of a given finite straight segment.",
+        "dependencies": ["I.1","I.9","I.Def.20","I.4"]
+    },
+    {
+        "identifier": "I.11",
+        "title": "Perpendicular from a point on a line",
+        "category": "proposition",
+        "description": "Construct a straight line perpendicular to a given straight line at a specified point on it.",
+        "dependencies": ["I.3","I.1","P1","I.Def.20","I.8","I.Def.10"]
+    },
+    {
+        "identifier": "I.12",
+        "title": "Perpendicular from an external point",
+        "category": "proposition",
+        "description": "From a point outside a given straight line, construct a perpendicular meeting that line.",
+        "dependencies": ["P3","I.10","P1","I.Def.15","I.8","I.Def.10"]
+    },
+    {
+        "identifier": "I.13",
+        "title": "Angles on a straight line",
+        "category": "proposition",
+        "description": "A straight line meeting another forms either two right angles or two adjacent angles with a total of two right angles.",
+        "dependencies": ["I.Def.10","I.11","CN2","CN1"]
+    },
+    {
+        "identifier": "I.14",
+        "title": "Converse of supplementary adjacent angles",
+        "category": "proposition",
+        "description": "If two rays on opposite sides of another ray form adjacent angles totaling 180 degrees, they lie along one straight line.",
+        "dependencies": ["P2","I.13","P4","CN1","CN3"]
+    },
+    {
+        "identifier": "I.15",
+        "title": "Vertical angles theorem",
+        "category": "proposition",
+        "description": "When two straight lines intersect, the two pairs of opposite angles are equal.",
+        "dependencies": ["I.13","P4","CN1","CN3"]
+    },
+    {
+        "identifier": "I.16",
+        "title": "Exterior angle inequality",
+        "category": "proposition",
+        "description": "After extending one side of a triangle, its resulting exterior angle exceeds either nonadjacent interior angle.",
+        "dependencies": ["I.10","P1","P2","I.3","I.15","I.4","CN5"]
+    },
+    {
+        "identifier": "I.17",
+        "title": "Two angles of a triangle",
+        "category": "proposition",
+        "description": "Every pair of interior angles in a triangle has a sum smaller than 180 degrees.",
+        "dependencies": ["P2","I.16","I.13"]
+    },
+    {
+        "identifier": "I.18",
+        "title": "Greater side implies greater opposite angle",
+        "category": "proposition",
+        "description": "Within a triangle, a longer side lies opposite a larger angle.",
+        "dependencies": ["I.3","P1","I.16","I.5"]
+    },
+    {
+        "identifier": "I.19",
+        "title": "Greater angle implies greater opposite side",
+        "category": "proposition",
+        "description": "Within a triangle, a larger angle faces a longer side.",
+        "dependencies": ["I.5","I.18"]
+    },
+    {
+        "identifier": "I.20",
+        "title": "Triangle inequality",
+        "category": "proposition",
+        "description": "The combined lengths of any two sides of a triangle exceed the length of the third.",
+        "dependencies": ["P2","I.3","P1","I.5","CN5","I.19"]
+    },
+    {
+        "identifier": "I.21",
+        "title": "Interior broken line inequality",
+        "category": "proposition",
+        "description": "Join an interior point of a triangle to the two endpoints of a side. These segments together are shorter than the other two sides, and the angle they form is larger than the corresponding angle at the opposite vertex.",
+        "dependencies": ["P2","I.20","I.16"]
+    },
+    {
+        "identifier": "I.22",
+        "title": "Constructing a triangle from three lengths",
+        "category": "proposition",
+        "description": "Construct a triangle from three given positive segment lengths, provided the sum of any two exceeds the third.",
+        "dependencies": ["I.20","P2","I.3","P3","P1","I.Def.16","CN1"]
+    },
+    {
+        "identifier": "I.23",
+        "title": "Copying an angle",
+        "category": "proposition",
+        "description": "At a prescribed point on a straight line, construct an angle matching a given rectilinear angle.",
+        "dependencies": ["P1","I.22","I.8"]
+    },
+    {
+        "identifier": "I.24",
+        "title": "Hinge theorem",
+        "category": "proposition",
+        "description": "If two pairs of corresponding sides of two triangles agree while their included angles differ, the triangle with the larger included angle has the longer third side.",
+        "dependencies": ["I.23","I.3","P1","I.4","I.5","I.19"]
+    },
+    {
+        "identifier": "I.25",
+        "title": "Converse hinge theorem",
+        "category": "proposition",
+        "description": "If two pairs of corresponding sides agree while the third side of one triangle is longer, its included angle between the equal sides is larger.",
+        "dependencies": ["I.4","I.24"]
+    },
+    {
+        "identifier": "I.26",
+        "title": "Angle-side congruence",
+        "category": "proposition",
+        "description": "Two triangles with two equal corresponding angles and one equal corresponding side, either adjacent to both angles or opposite one of them, have equal corresponding remaining sides and angles.",
+        "dependencies": ["I.3","P1","I.4","CN1","I.16"]
+    },
+    {
+        "identifier": "I.27",
+        "title": "Equal alternate angles imply parallel lines",
+        "category": "proposition",
+        "description": "If a transversal creates equal alternate interior angles on two straight lines, those lines are parallel.",
+        "dependencies": ["I.16","I.Def.23"]
+    },
+    {
+        "identifier": "I.28",
+        "title": "Other angle criteria for parallel lines",
+        "category": "proposition",
+        "description": "Two lines are parallel if a transversal creates equal corresponding angles or same-side interior angles whose sum is 180 degrees.",
+        "dependencies": ["I.15","CN1","I.27","I.13","P4","CN3"]
+    },
+    {
+        "identifier": "I.29",
+        "title": "Angles formed by parallel lines",
+        "category": "proposition",
+        "description": "A transversal crossing parallel lines creates equal alternate and corresponding angles and supplementary same-side interior angles.",
+        "dependencies": ["I.13","P5","I.15","CN1","CN2"]
+    },
+    {
+        "identifier": "I.30",
+        "title": "Transitivity of parallelism",
+        "category": "proposition",
+        "description": "Two distinct straight lines parallel to a third straight line are parallel to each other.",
+        "dependencies": ["I.29","CN1"]
+    },
+    {
+        "identifier": "I.31",
+        "title": "Parallel line through a point",
+        "category": "proposition",
+        "description": "Construct a line through a specified point parallel to a given straight line.",
+        "dependencies": ["P1","I.23","P2","I.27"]
+    },
+    {
+        "identifier": "I.32",
+        "title": "Triangle angle sum and exterior angle",
+        "category": "proposition",
+        "description": "A triangle's interior angles total 180 degrees, and an exterior angle equals the sum of its two nonadjacent interior angles.",
+        "dependencies": ["I.31","I.29","CN2","I.13","CN1"]
+    },
+    {
+        "identifier": "I.33",
+        "title": "Joining equal parallel segments",
+        "category": "proposition",
+        "description": "Joining corresponding endpoints of two equal parallel segments oriented the same way produces segments that are themselves equal and parallel.",
+        "dependencies": ["P1","I.29","I.4","I.27"]
+    },
+    {
+        "identifier": "I.34",
+        "title": "Parallelogram properties",
+        "category": "proposition",
+        "description": "Opposite sides and opposite angles of a parallelogram are equal, and either diagonal divides it into two triangles of equal area.",
+        "dependencies": ["I.29","I.26","CN2","I.4"]
+    },
+    {
+        "identifier": "I.35",
+        "title": "Parallelograms on a shared base",
+        "category": "proposition",
+        "description": "Parallelograms on a common base between the same parallel lines have equal areas.",
+        "dependencies": ["I.34","CN1","CN2","I.29","I.4","CN3"]
+    },
+    {
+        "identifier": "I.36",
+        "title": "Parallelograms on equal bases",
+        "category": "proposition",
+        "description": "Parallelograms with equal base lengths lying between the same parallels have equal areas.",
+        "dependencies": ["P1","I.34","CN1","I.33","I.35"]
+    },
+    {
+        "identifier": "I.37",
+        "title": "Triangles on a shared base",
+        "category": "proposition",
+        "description": "Triangles sharing a base and lying between the same parallels have equal areas.",
+        "dependencies": ["P2","I.31","I.35","I.34"]
+    },
+    {
+        "identifier": "I.38",
+        "title": "Triangles on equal bases",
+        "category": "proposition",
+        "description": "Triangles with equal base lengths between the same parallel lines have equal areas.",
+        "dependencies": ["P2","I.31","I.36","I.34"]
+    },
+    {
+        "identifier": "I.39",
+        "title": "Equal-area triangles on a shared base",
+        "category": "proposition",
+        "description": "Equal-area triangles on the same base and the same side of that base have their opposite vertices on a line parallel to the base.",
+        "dependencies": ["P1","I.31","I.37","CN1"]
+    },
+    {
+        "identifier": "I.40",
+        "title": "Equal-area triangles on equal bases",
+        "category": "proposition",
+        "description": "Equal-area triangles with equal bases on a common line and on its same side lie between the same parallel lines.",
+        "dependencies": ["P1","I.31","I.38","CN1"]
+    },
+    {
+        "identifier": "I.41",
+        "title": "Parallelogram and triangle area",
+        "category": "proposition",
+        "description": "A parallelogram has twice the area of a triangle when they share a base and lie between the same parallels.",
+        "dependencies": ["P1","I.37","I.34"]
+    },
+    {
+        "identifier": "I.42",
+        "title": "Parallelogram equal in area to a triangle",
+        "category": "proposition",
+        "description": "Construct a parallelogram having a prescribed rectilinear angle and the same area as a given triangle.",
+        "dependencies": ["I.10","P1","I.23","I.31","I.38","I.41","CN1"]
+    },
+    {
+        "identifier": "I.43",
+        "title": "Complementary parallelogram areas",
+        "category": "proposition",
+        "description": "The two complementary parallelograms formed around the diagonal of a parallelogram have equal areas.",
+        "dependencies": ["I.34","CN2","CN3"]
+    },
+    {
+        "identifier": "I.44",
+        "title": "Applying a parallelogram to a segment",
+        "category": "proposition",
+        "description": "On a specified segment and in a specified rectilinear angle, construct a parallelogram equal in area to a given triangle.",
+        "dependencies": ["I.42","P2","I.31","P1","I.29","P5","I.43","CN1","I.15"]
+    },
+    {
+        "identifier": "I.45",
+        "title": "Parallelogram equal in area to a polygon",
+        "category": "proposition",
+        "description": "Given a rectilinear figure and a prescribed angle, construct a parallelogram with the same area and that angle.",
+        "dependencies": ["P1","I.42","I.44","CN1","CN2","I.29","I.14","I.34","I.30","I.33"]
+    },
+    {
+        "identifier": "I.46",
+        "title": "Square construction",
+        "category": "proposition",
+        "description": "Given a straight segment, construct a square having it as one side.",
+        "dependencies": ["I.11","I.3","I.31","I.34","I.29","P4","I.Def.22"]
+    },
+    {
+        "identifier": "I.47",
+        "title": "Pythagorean theorem",
+        "category": "proposition",
+        "description": "In a right triangle, the square built on the hypotenuse has an area equal to the combined areas of the squares on the two legs.",
+        "dependencies": ["I.46","I.31","P1","I.Def.22","I.14","P4","CN2","I.4","I.41"]
+    },
+    {
+        "identifier": "I.48",
+        "title": "Converse of the Pythagorean theorem",
+        "category": "proposition",
+        "description": "If the square on one triangle side equals in area the sum of the squares on the other two sides, the angle between those other sides is right.",
+        "dependencies": ["I.11","I.3","P1","CN2","I.47","CN1","I.8"]
+    }
+]
